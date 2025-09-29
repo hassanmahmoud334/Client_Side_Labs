@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>linked list</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #listContainer{
+            display: flex;
+            flex-wrap: wrap;
+
+            align-items: center;
+        }
+        #listDisplay{
+            display: flex;
+            flex-wrap: wrap;
+
+            margin-top: 20px;
+            
+        }   
+        .node{
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            margin-bottom: 5px;
+            display: flex;
+            margin-right: 10px;
+            background-color: green;
+            color: white;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            line-height: 15px;
+            font-weight: bold;
+            border: 1px solid #000;
+            animation: node 1s ease-in-out 0s infinite alternate;
+        }
+        @keyframes node {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-10px); }
+        }
+
+        .arrow{
+            width: 30px;
+            height: 30px;
+            margin-right: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            line-height: 15px;
+            font-weight: bold;
+            border: none;
+            animation: node 1s ease-in-out 0s infinite alternate;
+        }
+        .fade-out {
+            animation: fadeOut 0.5s forwards; /* forwards keeps final state (opacity 0) */
+        }
+
+        @keyframes fadeOut {
+            from { opacity: 1; transform: scale(1); }
+            to   { opacity: 0; transform: scale(0.7); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Linked List Operations</h1>
+    <div>
+        <input type="text" id="valueInput" placeholder="Enter value" maxlength="4">
+        <button onclick="displayPushedValue()">Add Value</button>
+        <button onclick="displayPop()">Remove Value</button>
+    </div>
+    <div id="listDisplay">
+        
+        <div id="listContainer">
+            
+        </div>
+    </div>
+<script src="linkedListScript.js"></script>
+</body>
+</html>

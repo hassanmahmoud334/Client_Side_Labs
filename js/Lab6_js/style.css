@@ -1,0 +1,30 @@
+body {
+font-family: Arial, sans-serif;
+margin: 50px;
+}
+table {
+width: 100%;
+text-align: left;
+}
+table th{
+    background-color: rgb(167, 233, 184);
+}
+tr:nth-child(even){
+    background-color: rgb(232, 232, 235);
+}
+th, td {
+border: 2px solid #beb9b9;
+padding: 10px;
+}
+
+th {
+background: #ffffff;
+}
+
+th button {
+border: none;
+background: transparent;
+cursor: pointer;
+font-size: 14px;
+margin-left: 5px;
+}
